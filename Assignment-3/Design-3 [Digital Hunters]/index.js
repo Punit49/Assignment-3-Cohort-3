@@ -7,4 +7,3 @@ window.addEventListener("load", () => {
         modale.classList.remove("hidden");
     }
 });
-
